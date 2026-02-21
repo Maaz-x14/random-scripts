@@ -1,25 +1,41 @@
-# GitHub Unfollow Script
+# Random Scripts
 
-This Python script helps you **unfollow all GitHub accounts except those in your whitelist**.  
-Useful for cleaning up your following list while keeping important connections.
+A collection of small, useful, and fun Python scripts for automation, productivity, and experiments.  
+Each script is self-contained and documented for quick use.
 
-## Features
+## 📂 Scripts Included
 
-- Fetches **all following users** (handles pagination).
-- Unfollows everyone **not in your whitelist**.
-- Simple and lightweight, using the GitHub REST API.
+- **[unfollow.py](unfollow.py)**  
+  Unfollow all GitHub accounts except those in a whitelist. Handles pagination to fetch all followed users.
 
-## Requirements
+- **[clipboard_manager.py](clipboard_manager.py)**  
+  Manage clipboard history, recall past entries, and re-copy them.
+
+*(More scripts will be added over time)*
+
+## 🚀 Usage
+
+Each script is standalone. Run with:
+
+```bash
+python script_name.py
+```
+
+## 🛠 Requirements
 
 - Python 3.x
-- `requests` library (`pip install requests`)
-- GitHub **Personal Access Token** (classic)
 
-## Usage
+Some scripts may require extra libraries:
 
-1. Replace `USERNAME` and `TOKEN` in the script with your GitHub username and token.
-2. Add usernames you want to keep in the `WHITELIST` set.
-3. Run the script:
+- `requests`
+- `pyperclip`
 
-   ```bash
-   python unfollow.py
+### Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## 📜 License
+
+Licensed under Apache-2.0. Free to use and modify.
